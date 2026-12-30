@@ -43,6 +43,21 @@ Currently it does everything I want except I do not have the lights for the Blue
 
 The keymap is designed specifically for use with the Dvorak keyboard layout implemented in software.
 
+I use the massive number of thumb keys to provide direct access to a lot of useful buttons without needing to dive into layers.
+
+I fit an entire inverted-T arrow-key layout in the right thumb cluster, and using alt-tab resembles your muscle memory in the left hand.
+
+Arrows, printscrn, and pageup/pagedown are not designed to be reached without moving your hands, but all the rest are.
+Printscrn might seem like an odd choice but I didn't have anything better to put there, honestly.
+
+Among frequently-used thumb keys, I use space on my left thumb, so I put shift and enter on the right thumb.
+Ctrl ends up on the left, making ctrl+shift usable.
+
+On the bottom row are the Fn and Num layer keys.
+
+I selected keycaps so that the top row can be pressed without pressing the bottom row, but they can easily be pressed simultaneously if desired for shift-number punctuation.
+The low keycaps also help you line up your fingers for the arrow keys and stop you from accidentally hitting pgup/pgdn when you want to use the super key.
+
 ```
 Default layer
 .--------------------------------------------..--------------------------------------------.
@@ -59,6 +74,11 @@ Default layer
 ```
 
 The next layer is a number layer for data entry and programming purposes (Dvorak punctuation result in parentheses).
+
+I have all the numbers on the home row instead of in a numpad layer because 8 fingers are more than 3 fingers.
+Additionally, this has some synergy with Dvorak's left hand top row punctuation; I put the arithmetic operators on the right hand top row.
+
+The bottom row acts as the F keys, which spill into the left thumb cluster.
 
 I also have an extra layer button for the Bluetooth commands.
 
@@ -77,6 +97,16 @@ I also have an extra layer button for the Bluetooth commands.
 ```
 
 The function layer provides miscellaneous additional punctuation, navigation, and mouse keys. Dvorak punctuation changes in parentheses.
+
+Generally punctuation is located near where it would be on a standard keyboard (with Dvorak).
+
+ESDF and home row mouse buttons mean I don't have to move my hands at all. QMK's mouse inputs kinda suck but ZMK does it much more smoothly.
+
+The bottom row on the left is media controls.
+
+Surprisingly, I relegate backspace/delete/insert to this layer on the bottom row of the right hand.
+
+Backspacing and deleting is one hand so it's not actually a chore at all. I used to have Backspace where Printscrn is now, and I hated reaching for it.
 
 ```
 .--------------------------------------------..--------------------------------------------.
